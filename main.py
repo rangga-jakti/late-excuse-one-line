@@ -27,6 +27,8 @@ def validate(line: str) -> None:
     assert "10 more minutes" in line
     assert "unanimous vote" in line
     assert line.startswith("Sorry I'm late:"), "it must read as an excuse"
+    assert line.endswith("?"), "the shrug at the end carries the joke"
+    assert line.count("9") == 2, "nine set, nine voting, no third nine"
 
 
 def main() -> None:
